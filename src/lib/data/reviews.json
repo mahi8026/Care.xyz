@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "userName": "Sarah Johnson",
+    "userEmail": "sarah.johnson@example.com",
+    "serviceType": "Baby Care Service",
+    "rating": 5.0,
+    "review": "Excellent babysitter! My daughter felt comfortable immediately. Very professional and caring.",
+    "userPhoto": "https://randomuser.me/api/portraits/women/32.jpg",
+    "date": "2024-12-15T14:30:00.000Z"
+  },
+  {
+    "id": "2",
+    "userName": "Michael Chen",
+    "userEmail": "michael.chen@example.com",
+    "serviceType": "Elderly Care Service",
+    "rating": 4.8,
+    "review": "The caregiver was wonderful with my elderly mother. Very patient and attentive to her needs.",
+    "userPhoto": "https://randomuser.me/api/portraits/men/45.jpg",
+    "date": "2024-12-10T10:15:00.000Z"
+  },
+  {
+    "id": "3",
+    "userName": "Emily Rodriguez",
+    "userEmail": "emily.rodriguez@example.com",
+    "serviceType": "Sick Care Service",
+    "rating": 4.9,
+    "review": "Professional medical care during my recovery. Helped with medication and daily activities perfectly.",
+    "userPhoto": "https://randomuser.me/api/portraits/women/28.jpg",
+    "date": "2024-12-08T16:45:00.000Z"
+  },
+  {
+    "id": "4",
+    "userName": "David Thompson",
+    "userEmail": "david.thompson@example.com",
+    "serviceType": "Baby Care Service",
+    "rating": 4.7,
+    "review": "Great service! The babysitter was punctual and my kids loved spending time with her.",
+    "userPhoto": "https://randomuser.me/api/portraits/men/33.jpg",
+    "date": "2024-12-05T09:20:00.000Z"
+  },
+  {
+    "id": "5",
+    "userName": "Lisa Park",
+    "userEmail": "lisa.park@example.com",
+    "serviceType": "Elderly Care Service",
+    "rating": 5.0,
+    "review": "Exceptional care for my father. The caregiver was compassionate and highly skilled.",
+    "userPhoto": "https://randomuser.me/api/portraits/women/41.jpg",
+    "date": "2024-12-01T12:00:00.000Z"
+  },
+  {
+    "id": "6",
+    "userName": "James Wilson",
+    "userEmail": "james.wilson@example.com",
+    "serviceType": "Sick Care Service",
+    "rating": 4.6,
+    "review": "Reliable and professional care during a difficult time. Highly recommend their services.",
+    "userPhoto": "https://randomuser.me/api/portraits/men/29.jpg",
+    "date": "2024-11-28T15:30:00.000Z"
+  }
+]

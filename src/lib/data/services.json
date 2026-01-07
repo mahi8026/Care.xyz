@@ -1,0 +1,53 @@
+[
+  {
+    "id": "baby-care",
+    "title": "Baby Care Service",
+    "description": "Professional babysitting and childcare services for infants and toddlers. Our trained caregivers provide safe, nurturing care while you're away.",
+    "hourlyRate": 150,
+    "features": [
+      "Certified childcare professionals",
+      "Age-appropriate activities and games",
+      "Meal preparation and feeding assistance",
+      "Diaper changing and hygiene care",
+      "Emergency first aid trained",
+      "Background verified caregivers"
+    ],
+    "image": "/images/baby-care.jpg",
+    "minDuration": 2,
+    "maxDuration": 24
+  },
+  {
+    "id": "elderly-care",
+    "title": "Elderly Care Service",
+    "description": "Compassionate care for elderly family members including companionship, medication reminders, and daily living assistance.",
+    "hourlyRate": 200,
+    "features": [
+      "Experienced elderly care specialists",
+      "Medication management and reminders",
+      "Mobility and physical assistance",
+      "Companionship and emotional support",
+      "Light housekeeping and meal prep",
+      "Health monitoring and reporting"
+    ],
+    "image": "/images/elderly-care.jpg",
+    "minDuration": 4,
+    "maxDuration": 48
+  },
+  {
+    "id": "sick-care",
+    "title": "Sick People Care Service",
+    "description": "Specialized care for individuals recovering from illness or managing chronic conditions. Professional support for medical needs and daily activities.",
+    "hourlyRate": 250,
+    "features": [
+      "Medically trained caregivers",
+      "Post-operative care assistance",
+      "Chronic condition management",
+      "Physical therapy support",
+      "Medical appointment coordination",
+      "24/7 emergency response"
+    ],
+    "image": "/images/sick-care.jpg",
+    "minDuration": 4,
+    "maxDuration": 72
+  }
+]
